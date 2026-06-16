@@ -1,0 +1,1 @@
+untuk file sign_mnist_train.csv sizenya > 25mb, maka dari itu gabisa diupload
